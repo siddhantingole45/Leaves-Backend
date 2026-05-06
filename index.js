@@ -24,7 +24,7 @@ app.use("/images", express.static(path.join(__dirname, "/images")));
 //   .catch((err) => console.log(err));
 
 mongoose.connect(
-  "mongodb+srv://siddhantingole10:siddhu45ingole07@cluster0.xvrfq.mongodb.net/leavesBlog?retryWrites=true&w=majority&appName=Cluster0",
+  process.env.MONGO_URL,
   {
     useNewUrlParser: true,
     useUnifiedTopology: true,
